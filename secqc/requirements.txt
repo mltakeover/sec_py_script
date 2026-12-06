@@ -1,0 +1,13 @@
+# Python 3.10-3.13 (3.11 recommended): onnxruntime has no wheels for newer Python yet.
+# core (deterministic tier)
+numpy>=1.26
+pillow>=10.0
+scipy>=1.11            # perceptual hash (optional; dhash works without it)
+zxing-cpp>=2.2         # barcode decoding (optional but recommended)
+rapidocr_onnxruntime>=1.2   # OCR, ships its ONNX models inside the wheel -> works offline
+onnxruntime>=1.17
+# model tier
+httpx>=0.27
+# tests
+pytest>=8
+setuptools>=68        # used by the packaging test (builds a wheel)

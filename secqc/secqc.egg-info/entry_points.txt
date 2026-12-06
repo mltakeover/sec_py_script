@@ -1,0 +1,2 @@
+[console_scripts]
+secqc = secqc.cli:main

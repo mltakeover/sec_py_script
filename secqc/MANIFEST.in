@@ -1,0 +1,3 @@
+include secqc/survey_definitions.json
+include secqc/prompts/*.md secqc/prompts/*.json
+include README.md HANDOVER.md requirements.txt environment.yml

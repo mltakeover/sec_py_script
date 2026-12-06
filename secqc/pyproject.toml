@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "secqc"
+version = "0.4.0"
+description = "SEC meter maintenance ticket checks: deterministic photo/record tier + model judgment"
+requires-python = ">=3.10,<3.14"
+dependencies = ["numpy", "pillow", "scipy", "zxing-cpp", "rapidocr_onnxruntime", "onnxruntime", "httpx"]
+
+[project.scripts]
+secqc = "secqc.cli:main"
+
+[tool.setuptools]
+include-package-data = true
+
+[tool.setuptools.packages.find]
+include = ["secqc*"]
+
+[tool.setuptools.package-data]
+secqc = ["survey_definitions.json", "prompts/*.md", "prompts/*.json"]

@@ -1,0 +1,7 @@
+numpy
+pillow
+scipy
+zxing-cpp
+rapidocr_onnxruntime
+onnxruntime
+httpx

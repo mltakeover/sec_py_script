@@ -1,0 +1,2367 @@
+{
+ "version": "0.3.0",
+ "task_id": "33559518",
+ "folder": "tests/fixtures/33559518",
+ "ifs": {
+  "task_id": "33559518",
+  "request_id": "44538773",
+  "task_type": "METER REPLACEMENT",
+  "req_type": "",
+  "activity": "METER REPLACEMENT",
+  "category_raw": "METER MAINTENANCE",
+  "category": "METER MAINTENANCE",
+  "sticker_task": false,
+  "meter_no": "AES2320896633640",
+  "new_meter_no": "",
+  "subs_nbr": "33160073034",
+  "breaker_capacity": 50,
+  "meter_type": "SMD",
+  "meter_condition": "سيئ",
+  "meter_voltage": "220",
+  "work_day": "2026-03-05",
+  "work_day_source": "date_time",
+  "lat": null,
+  "lng": null,
+  "premise_id": "",
+  "office_cd": "3520"
+ },
+ "manifest": {
+  "source": "folder_scan",
+  "list_key": "",
+  "declared_total": null,
+  "rows": 0,
+  "listed": [
+   "task_2554731022_370103_20260305070934.jpg",
+   "task_2554731022_370103_20260305070940.jpg",
+   "task_2554731022_370103_20260305070950.jpg",
+   "task_2554731022_370103_20260305070959.jpg"
+  ],
+  "invalid_rows": [],
+  "duplicate_rows": [],
+  "missing": [],
+  "extra": [],
+  "hash_mismatch": [],
+  "size_mismatch": [],
+  "count_problems": [],
+  "complete": true
+ },
+ "survey_definition": {
+  "key": "METER REPLACEMENT",
+  "approved": false,
+  "source": "Derived from sample ticket 33559518 - NOT confirmed by SEC",
+  "required": [
+   "meter_number_match",
+   "torque_wrench_picture",
+   "lug_screw",
+   "meter_picture",
+   "box_picture",
+   "ct_ratio_match",
+   "meter_reachable",
+   "subscription_match",
+   "breaker_match",
+   "box_material",
+   "meter_condition",
+   "action_taken",
+   "sticker_placed_meter",
+   "sticker_exists_box",
+   "sticker_exists_meter"
+  ],
+  "required_extras": [
+   "new_meter_number"
+  ]
+ },
+ "survey": {
+  "answers": {
+   "lug_screw": {
+    "key": "مسمار مربط الشركة (قوة الشد 35)",
+    "raw": "تم",
+    "english": "Done",
+    "kind": "enum",
+    "needs_translation": false
+   },
+   "meter_reachable": {
+    "key": "هل يمكن الوصول للعداد",
+    "raw": "نعم - يمكن الوصول للعداد",
+    "english": "Yes - يمكن الوصول للعداد",
+    "kind": "enum",
+    "needs_translation": true
+   },
+   "subscription_match": {
+    "key": "هل رقم الاشتراك مطابق؟",
+    "raw": "مطابق",
+    "english": "Correct",
+    "kind": "enum",
+    "needs_translation": false
+   },
+   "meter_number_match": {
+    "key": "هل رقم العداد مطابق؟",
+    "raw": "مطابق",
+    "english": "Correct",
+    "kind": "enum",
+    "needs_translation": false
+   },
+   "breaker_match": {
+    "key": "هل رقم القاطع مطابق؟",
+    "raw": "مطابق",
+    "english": "Correct",
+    "kind": "enum",
+    "needs_translation": false
+   },
+   "ct_ratio_match": {
+    "key": "هل نسبة محول التيار مطابق؟",
+    "raw": "مطابق",
+    "english": "Correct",
+    "kind": "enum",
+    "needs_translation": false
+   },
+   "action_taken": {
+    "key": "الاجراء المتخذ",
+    "raw": "تم استبدال العداد ولا يحتاج إلى صيانة",
+    "english": "تم استبدال العداد ولا يحتاج إلى صيانة",
+    "kind": "free_text",
+    "needs_translation": true
+   },
+   "box_material": {
+    "key": "نوع الصندوق",
+    "raw": "فايبر",
+    "english": "Fiber",
+    "kind": "enum",
+    "needs_translation": false
+   },
+   "sticker_placed_box": {
+    "key": "هل تم وضع ملصق تحذيري على الصندوق؟",
+    "raw": "لا",
+    "english": "No",
+    "kind": "enum",
+    "needs_translation": false
+   },
+   "sticker_placed_meter": {
+    "key": "هل تم وضع ملصق تحذيري على العداد؟",
+    "raw": "لا",
+    "english": "No",
+    "kind": "enum",
+    "needs_translation": false
+   },
+   "meter_condition": {
+    "key": "حالة العداد",
+    "raw": "سيئ",
+    "english": "Bad",
+    "kind": "enum",
+    "needs_translation": false
+   },
+   "meter_picture": {
+    "key": "صورة للعداد",
+    "raw": "survey_result_2554731022_370103_20260305072506.jpg",
+    "english": "survey_result_2554731022_370103_20260305072506.jpg",
+    "kind": "attachment",
+    "needs_translation": false
+   },
+   "torque_wrench_picture": {
+    "key": "صورة مفتاح العزم",
+    "raw": "survey_result_2554731022_370103_20260305072445.jpg",
+    "english": "survey_result_2554731022_370103_20260305072445.jpg",
+    "kind": "attachment",
+    "needs_translation": false
+   },
+   "sticker_exists_box": {
+    "key": "هل يوجد ملصق تحذيري  على صندوق العداد؟",
+    "raw": "لا",
+    "english": "No",
+    "kind": "enum",
+    "needs_translation": false
+   },
+   "box_picture": {
+    "key": "صورة لكامل الصندوق من الخارج",
+    "raw": "survey_result_2554731022_370103_20260305072454.jpg",
+    "english": "survey_result_2554731022_370103_20260305072454.jpg",
+    "kind": "attachment",
+    "needs_translation": false
+   },
+   "sticker_exists_meter": {
+    "key": "هل يوجد ملصق تحذيري  على العداد؟",
+    "raw": "لا",
+    "english": "No",
+    "kind": "enum",
+    "needs_translation": false
+   }
+  },
+  "extras": {
+   "meter_reading": "223940",
+   "meter_voltage": "220",
+   "meter_number_entered": "AES2320896633640",
+   "meter_model": "WC 100",
+   "new_meter_number": "ECC2420841180758",
+   "new_meter_reading": "0000",
+   "new_meter_digits": "4",
+   "breaker_capacity_entered": "50",
+   "work_type": "استبدال عداد"
+  },
+  "unmapped": {}
+ },
+ "photos": [
+  {
+   "file": "task_2554731022_370103_20260305070934.jpg",
+   "ok": true,
+   "exif": {},
+   "width": 768,
+   "height": 1024,
+   "bytes": 210231,
+   "quality": {
+    "blur": 795.6,
+    "brightness": 154.0,
+    "blurry": false,
+    "dark": false
+   },
+   "dhash": "2325e0cec8ecc0e0",
+   "phash": "843e7a3960c19599",
+   "watermark": {
+    "task_id": "33559518",
+    "request_id": "44538773",
+    "meter_no": "AES2320896633640",
+    "date_raw": "03/05/202607:09",
+    "date_iso": "2026-03-05",
+    "time": "07:09",
+    "lat": 29.63974479,
+    "lng": 43.52391438,
+    "lines": [
+     "TaskId33559518-RequestId44538773",
+     "Meter No:AES2320896633640",
+     "Date:03/05/202607:09",
+     "Location:29.6397447900,43.5239143800"
+    ],
+    "readable": true,
+    "box": [
+     404,
+     922,
+     661,
+     998
+    ]
+   },
+   "ocr_lines": [
+    {
+     "text": "Sand Eloetnety Comgmy",
+     "conf": 0.543,
+     "box": [
+      188,
+      298,
+      334,
+      317
+     ]
+    },
+    {
+     "text": "1000impulse/kWh",
+     "conf": 0.838,
+     "box": [
+      586,
+      377,
+      667,
+      394
+     ]
+    },
+    {
+     "text": "8.0",
+     "conf": 0.631,
+     "box": [
+      325,
+      408,
+      360,
+      431
+     ]
+    },
+    {
+     "text": "adims",
+     "conf": 0.655,
+     "box": [
+      170,
+      411,
+      228,
+      435
+     ]
+    },
+    {
+     "text": "00023940kwh",
+     "conf": 0.834,
+     "box": [
+      325,
+      426,
+      484,
+      464
+     ]
+    },
+    {
+     "text": "1000impulse/kyarm",
+     "conf": 0.852,
+     "box": [
+      584,
+      422,
+      670,
+      436
+     ]
+    },
+    {
+     "text": "PLCPrime1.4",
+     "conf": 0.814,
+     "box": [
+      601,
+      474,
+      672,
+      487
+     ]
+    },
+    {
+     "text": "5CTB3CBT010AS0",
+     "conf": 0.907,
+     "box": [
+      485,
+      504,
+      612,
+      522
+     ]
+    },
+    {
+     "text": "IEC62052-11",
+     "conf": 0.874,
+     "box": [
+      494,
+      524,
+      560,
+      538
+     ]
+    },
+    {
+     "text": "MDReset",
+     "conf": 0.754,
+     "box": [
+      629,
+      521,
+      690,
+      542
+     ]
+    },
+    {
+     "text": "drand",
+     "conf": 0.61,
+     "box": [
+      256,
+      533,
+      354,
+      575
+     ]
+    },
+    {
+     "text": "Scroll",
+     "conf": 0.814,
+     "box": [
+      358,
+      546,
+      391,
+      561
+     ]
+    },
+    {
+     "text": "3 Phase",
+     "conf": 0.684,
+     "box": [
+      493,
+      540,
+      537,
+      557
+     ]
+    },
+    {
+     "text": "MeterID:AES2320896633640",
+     "conf": 0.909,
+     "box": [
+      96,
+      564,
+      255,
+      584
+     ]
+    },
+    {
+     "text": "TAEM200704/S08",
+     "conf": 0.853,
+     "box": [
+      265,
+      565,
+      359,
+      584
+     ]
+    },
+    {
+     "text": "SECtemNo.90B402208",
+     "conf": 0.87,
+     "box": [
+      96,
+      581,
+      201,
+      600
+     ]
+    },
+    {
+     "text": "SEC CONTRACTNO.4400013026",
+     "conf": 0.938,
+     "box": [
+      224,
+      578,
+      393,
+      598
+     ]
+    },
+    {
+     "text": "Group D",
+     "conf": 0.81,
+     "box": [
+      335,
+      594,
+      375,
+      608
+     ]
+    },
+    {
+     "text": "GroupC",
+     "conf": 0.814,
+     "box": [
+      170,
+      597,
+      211,
+      611
+     ]
+    },
+    {
+     "text": "GroupE",
+     "conf": 0.781,
+     "box": [
+      423,
+      593,
+      464,
+      607
+     ]
+    },
+    {
+     "text": "3:x133/230V",
+     "conf": 0.855,
+     "box": [
+      499,
+      605,
+      565,
+      619
+     ]
+    },
+    {
+     "text": "ZuReacivePowemBllngPendAverageTotalRale",
+     "conf": 0.719,
+     "box": [
+      180,
+      603,
+      488,
+      630
+     ]
+    },
+    {
+     "text": "irr-lirr xr",
+     "conf": 0.724,
+     "box": [
+      599,
+      599,
+      708,
+      621
+     ]
+    },
+    {
+     "text": "ZuAche Pove+",
+     "conf": 0.701,
+     "box": [
+      85,
+      612,
+      160,
+      629
+     ]
+    },
+    {
+     "text": "3×230/400V",
+     "conf": 0.851,
+     "box": [
+      498,
+      618,
+      566,
+      637
+     ]
+    },
+    {
+     "text": "ZuReactivePowerQVCurrentAverage1",
+     "conf": 0.806,
+     "box": [
+      181,
+      622,
+      390,
+      643
+     ]
+    },
+    {
+     "text": "1Rate16 Rale6",
+     "conf": 0.805,
+     "box": [
+      405,
+      624,
+      485,
+      638
+     ]
+    },
+    {
+     "text": "clsE.rr.xr",
+     "conf": 0.637,
+     "box": [
+      604,
+      618,
+      709,
+      635
+     ]
+    },
+    {
+     "text": "22LiAcivePouer",
+     "conf": 0.715,
+     "box": [
+      84,
+      628,
+      156,
+      642
+     ]
+    },
+    {
+     "text": "10 (100)A,60HZ",
+     "conf": 0.849,
+     "box": [
+      501,
+      637,
+      581,
+      651
+     ]
+    },
+    {
+     "text": "2Rale27Rate7",
+     "conf": 0.839,
+     "box": [
+      404,
+      638,
+      486,
+      652
+     ]
+    },
+    {
+     "text": "6Maximum1",
+     "conf": 0.749,
+     "box": [
+      299,
+      639,
+      361,
+      653
+     ]
+    },
+    {
+     "text": "ZuReactivePower+",
+     "conf": 0.856,
+     "box": [
+      82,
+      640,
+      177,
+      659
+     ]
+    },
+    {
+     "text": "ZApparentPower+",
+     "conf": 0.817,
+     "box": [
+      182,
+      640,
+      273,
+      657
+     ]
+    },
+    {
+     "text": "Active CL1.0",
+     "conf": 0.825,
+     "box": [
+      502,
+      651,
+      568,
+      665
+     ]
+    },
+    {
+     "text": "3 Rale38Rate8",
+     "conf": 0.773,
+     "box": [
+      404,
+      652,
+      486,
+      666
+     ]
+    },
+    {
+     "text": "10 ZApparert Power-",
+     "conf": 0.752,
+     "box": [
+      177,
+      653,
+      270,
+      672
+     ]
+    },
+    {
+     "text": "7instantaneous value",
+     "conf": 0.896,
+     "box": [
+      299,
+      653,
+      398,
+      668
+     ]
+    },
+    {
+     "text": "ZLReacie Power-",
+     "conf": 0.677,
+     "box": [
+      83,
+      655,
+      185,
+      671
+     ]
+    },
+    {
+     "text": "4Rale4",
+     "conf": 0.79,
+     "box": [
+      404,
+      665,
+      447,
+      679
+     ]
+    },
+    {
+     "text": "BTime Integral1",
+     "conf": 0.839,
+     "box": [
+      299,
+      666,
+      376,
+      680
+     ]
+    },
+    {
+     "text": "Reactive CL 2.0",
+     "conf": 0.896,
+     "box": [
+      502,
+      666,
+      580,
+      680
+     ]
+    },
+    {
+     "text": "5ZLIReactive PowerQI 13ZPowexFacor",
+     "conf": 0.767,
+     "box": [
+      82,
+      667,
+      257,
+      684
+     ]
+    },
+    {
+     "text": "ral...d",
+     "conf": 0.528,
+     "box": [
+      595,
+      662,
+      711,
+      684
+     ]
+    },
+    {
+     "text": "Designed in Spain,Assembled in KSA2023",
+     "conf": 0.909,
+     "box": [
+      260,
+      691,
+      446,
+      707
+     ]
+    },
+    {
+     "text": "Saudl Electriclty Company",
+     "conf": 0.884,
+     "box": [
+      125,
+      714,
+      254,
+      732
+     ]
+    },
+    {
+     "text": "PropertyofSEC",
+     "conf": 0.877,
+     "box": [
+      260,
+      714,
+      332,
+      733
+     ]
+    },
+    {
+     "text": "20MA",
+     "conf": 0.562,
+     "box": [
+      588,
+      757,
+      632,
+      770
+     ]
+    },
+    {
+     "text": "POVIERFLOW",
+     "conf": 0.784,
+     "box": [
+      240,
+      961,
+      331,
+      985
+     ]
+    }
+   ],
+   "candidates": {
+    "serials": [
+     {
+      "serial": "AES2320896633640",
+      "context": "label",
+      "text": "MeterID:AES2320896633640"
+     }
+    ],
+    "partial_serial_digits": [
+     "00023940"
+    ],
+    "breaker_amps": [],
+    "meter_ratings": [
+     {
+      "base": 10,
+      "max": 100,
+      "text": "10 (100)A,60HZ"
+     }
+    ],
+    "plates": [],
+    "ct_ratios": [],
+    "display_readings": [
+     {
+      "kwh": "00023940",
+      "text": "00023940kwh"
+     }
+    ],
+    "excluded": [
+     {
+      "text": "SECtemNo.90B402208",
+      "why": "SEC item number"
+     },
+     {
+      "text": "SEC CONTRACTNO.4400013026",
+      "why": "SEC contract number, not a serial or plate"
+     }
+    ],
+    "breaker_words": false,
+    "meter_words": true,
+    "ct_words": false
+   },
+   "barcodes": [],
+   "photo_type": "meter",
+   "photo_type_signs": [
+    "meter label",
+    "meter text"
+   ],
+   "model_copy": "examples/33559518/model/task_2554731022_370103_20260305070934.jpg",
+   "crops": [
+    {
+     "kind": "serial",
+     "text": "MeterID:AES2320896633640",
+     "path": "examples/33559518/crops/task_2554731022_370103_20260305070934_serial_0.jpg"
+    }
+   ],
+   "timings_s": {
+    "decode": 0.012,
+    "quality_hash": 0.01,
+    "ocr_full": 2.415,
+    "barcode": 0.121,
+    "write_copies": 0.004,
+    "total": 2.565
+   },
+   "ocr_engine": "rapidocr"
+  },
+  {
+   "file": "task_2554731022_370103_20260305070940.jpg",
+   "ok": true,
+   "exif": {},
+   "width": 768,
+   "height": 1024,
+   "bytes": 187421,
+   "quality": {
+    "blur": 735.5,
+    "brightness": 148.3,
+    "blurry": false,
+    "dark": false
+   },
+   "dhash": "e149c9c88e0e9220",
+   "phash": "e20b4f30d49d74c3",
+   "watermark": {
+    "task_id": "33559518",
+    "request_id": "44538773",
+    "meter_no": "AES2320896633640",
+    "date_raw": "03/05/202607:09",
+    "date_iso": "2026-03-05",
+    "time": "07:09",
+    "lat": 29.63974479,
+    "lng": 43.52391438,
+    "lines": [
+     "Task Id33559518-Request Id44538773",
+     "Meter No:AES2320896633640",
+     "Date:03/05/202607:09",
+     "Location529.6397447900,43.5239143800"
+    ],
+    "readable": true,
+    "box": [
+     402,
+     921,
+     664,
+     1002
+    ]
+   },
+   "ocr_lines": [
+    {
+     "text": "Saudi Electricity Company",
+     "conf": 0.816,
+     "box": [
+      16,
+      459,
+      232,
+      490
+     ]
+    },
+    {
+     "text": "1000impulse/kWh",
+     "conf": 0.879,
+     "box": [
+      628,
+      580,
+      750,
+      604
+     ]
+    },
+    {
+     "text": "18.0",
+     "conf": 0.788,
+     "box": [
+      208,
+      624,
+      276,
+      660
+     ]
+    },
+    {
+     "text": "dims",
+     "conf": 0.67,
+     "box": [
+      1,
+      639,
+      68,
+      668
+     ]
+    },
+    {
+     "text": "00023940kwh",
+     "conf": 0.872,
+     "box": [
+      219,
+      654,
+      466,
+      707
+     ]
+    },
+    {
+     "text": "1000impulse/kvarh",
+     "conf": 0.837,
+     "box": [
+      628,
+      652,
+      759,
+      676
+     ]
+    },
+    {
+     "text": "...aa",
+     "conf": 0.501,
+     "box": [
+      623,
+      666,
+      766,
+      696
+     ]
+    },
+    {
+     "text": "T3L11213N+",
+     "conf": 0.672,
+     "box": [
+      204,
+      702,
+      361,
+      751
+     ]
+    },
+    {
+     "text": "PLCPrime1.4",
+     "conf": 0.85,
+     "box": [
+      660,
+      738,
+      767,
+      763
+     ]
+    },
+    {
+     "text": "5CTB3CBT010AS0",
+     "conf": 0.884,
+     "box": [
+      477,
+      796,
+      676,
+      822
+     ]
+    },
+    {
+     "text": "IEC62052-11",
+     "conf": 0.869,
+     "box": [
+      489,
+      829,
+      594,
+      854
+     ]
+    },
+    {
+     "text": "TAQYEES",
+     "conf": 0.732,
+     "box": [
+      262,
+      838,
+      313,
+      856
+     ]
+    },
+    {
+     "text": "MDF",
+     "conf": 0.522,
+     "box": [
+      738,
+      830,
+      767,
+      849
+     ]
+    },
+    {
+     "text": "afanar",
+     "conf": 0.764,
+     "box": [
+      113,
+      872,
+      247,
+      911
+     ]
+    },
+    {
+     "text": "Scroll",
+     "conf": 0.836,
+     "box": [
+      270,
+      872,
+      320,
+      894
+     ]
+    },
+    {
+     "text": "3Phase 4Wire",
+     "conf": 0.886,
+     "box": [
+      490,
+      859,
+      619,
+      885
+     ]
+    },
+    {
+     "text": "0896633640",
+     "conf": 0.904,
+     "box": [
+      1,
+      904,
+      96,
+      925
+     ]
+    },
+    {
+     "text": "TAEM200704/S08",
+     "conf": 0.859,
+     "box": [
+      119,
+      907,
+      264,
+      930
+     ]
+    },
+    {
+     "text": "SEC CONTRACT NO.4400013026",
+     "conf": 0.875,
+     "box": [
+      55,
+      931,
+      322,
+      954
+     ]
+    },
+    {
+     "text": "Group D",
+     "conf": 0.696,
+     "box": [
+      230,
+      955,
+      294,
+      979
+     ]
+    },
+    {
+     "text": "Gro",
+     "conf": 0.652,
+     "box": [
+      377,
+      956,
+      405,
+      975
+     ]
+    },
+    {
+     "text": "ZLiReactive Power QI",
+     "conf": 0.826,
+     "box": [
+      10,
+      979,
+      171,
+      1011
+     ]
+    },
+    {
+     "text": "Billing Period Average",
+     "conf": 0.883,
+     "box": [
+      194,
+      980,
+      342,
+      1003
+     ]
+    },
+    {
+     "text": "o Total",
+     "conf": 0.738,
+     "box": [
+      343,
+      980,
+      401,
+      1001
+     ]
+    },
+    {
+     "text": "3×230/400V",
+     "conf": 0.791,
+     "box": [
+      504,
+      999,
+      610,
+      1022
+     ]
+    },
+    {
+     "text": "Rate16 Rate6",
+     "conf": 0.846,
+     "box": [
+      362,
+      1008,
+      477,
+      1023
+     ]
+    }
+   ],
+   "candidates": {
+    "serials": [],
+    "partial_serial_digits": [
+     "00023940",
+     "0896633640"
+    ],
+    "breaker_amps": [],
+    "meter_ratings": [],
+    "plates": [],
+    "ct_ratios": [],
+    "display_readings": [
+     {
+      "kwh": "00023940",
+      "text": "00023940kwh"
+     }
+    ],
+    "excluded": [
+     {
+      "text": "SEC CONTRACT NO.4400013026",
+      "why": "SEC contract number, not a serial or plate"
+     }
+    ],
+    "breaker_words": false,
+    "meter_words": true,
+    "ct_words": false
+   },
+   "barcodes": [],
+   "photo_type": "meter",
+   "photo_type_signs": [
+    "meter text"
+   ],
+   "model_copy": "examples/33559518/model/task_2554731022_370103_20260305070940.jpg",
+   "crops": [],
+   "timings_s": {
+    "decode": 0.012,
+    "quality_hash": 0.01,
+    "ocr_full": 1.525,
+    "barcode": 0.157,
+    "write_copies": 0.005,
+    "total": 1.711
+   },
+   "ocr_engine": "rapidocr"
+  },
+  {
+   "file": "task_2554731022_370103_20260305070950.jpg",
+   "ok": true,
+   "exif": {},
+   "width": 768,
+   "height": 1024,
+   "bytes": 191089,
+   "quality": {
+    "blur": 586.2,
+    "brightness": 142.7,
+    "blurry": false,
+    "dark": false
+   },
+   "dhash": "8023f7e16169636b",
+   "phash": "8bf434d3d2d53425",
+   "watermark": {
+    "task_id": "33559518",
+    "request_id": "44538773",
+    "meter_no": "AES2320896633640",
+    "date_raw": "03/05/202607:09",
+    "date_iso": "2026-03-05",
+    "time": "07:09",
+    "lat": 29.63974479,
+    "lng": 43.52391438,
+    "lines": [
+     "Task Id 33559518 - Request Id 44538773",
+     "Meter No:AES2320896633640",
+     "Date:03/05/202607:09",
+     "Location:29.6397447900,43.5239143800"
+    ],
+    "readable": true,
+    "box": [
+     404,
+     919,
+     660,
+     998
+    ]
+   },
+   "ocr_lines": [
+    {
+     "text": "50A",
+     "conf": 0.741,
+     "box": [
+      341,
+      501,
+      382,
+      523
+     ]
+    },
+    {
+     "text": "MEMF Electricol",
+     "conf": 0.771,
+     "box": [
+      208,
+      523,
+      288,
+      545
+     ]
+    },
+    {
+     "text": "IndustriesCo",
+     "conf": 0.859,
+     "box": [
+      217,
+      540,
+      286,
+      557
+     ]
+    },
+    {
+     "text": "MOULDED CASE",
+     "conf": 0.857,
+     "box": [
+      410,
+      535,
+      526,
+      558
+     ]
+    },
+    {
+     "text": "ON",
+     "conf": 0.653,
+     "box": [
+      339,
+      553,
+      372,
+      572
+     ]
+    },
+    {
+     "text": "37-SDMS-01REV-03",
+     "conf": 0.883,
+     "box": [
+      192,
+      555,
+      311,
+      577
+     ]
+    },
+    {
+     "text": "CIRCUITBREAKER",
+     "conf": 0.877,
+     "box": [
+      410,
+      548,
+      525,
+      569
+     ]
+    },
+    {
+     "text": "MF1",
+     "conf": 0.661,
+     "box": [
+      410,
+      564,
+      438,
+      579
+     ]
+    },
+    {
+     "text": "In-50A,Ue-400V",
+     "conf": 0.751,
+     "box": [
+      191,
+      568,
+      310,
+      592
+     ]
+    },
+    {
+     "text": "100H",
+     "conf": 0.687,
+     "box": [
+      476,
+      566,
+      523,
+      584
+     ]
+    },
+    {
+     "text": "UI-750V.50/60H2",
+     "conf": 0.775,
+     "box": [
+      191,
+      582,
+      310,
+      605
+     ]
+    },
+    {
+     "text": "50A",
+     "conf": 0.668,
+     "box": [
+      334,
+      599,
+      368,
+      622
+     ]
+    },
+    {
+     "text": "SaudiElecuicityCompary",
+     "conf": 0.7,
+     "box": [
+      201,
+      653,
+      304,
+      673
+     ]
+    },
+    {
+     "text": "TEMCODE08373013",
+     "conf": 0.611,
+     "box": [
+      195,
+      666,
+      309,
+      690
+     ]
+    },
+    {
+     "text": "YEAR2016",
+     "conf": 0.827,
+     "box": [
+      221,
+      696,
+      281,
+      716
+     ]
+    },
+    {
+     "text": "SrNo1603175288",
+     "conf": 0.825,
+     "box": [
+      206,
+      708,
+      292,
+      726
+     ]
+    },
+    {
+     "text": "OFF",
+     "conf": 0.674,
+     "box": [
+      331,
+      718,
+      370,
+      732
+     ]
+    }
+   ],
+   "candidates": {
+    "serials": [],
+    "partial_serial_digits": [
+     "08373013",
+     "1603175288"
+    ],
+    "breaker_amps": [
+     {
+      "amps": 50,
+      "strength": "bare_label",
+      "text": "50A"
+     },
+     {
+      "amps": 50,
+      "strength": "rated_in",
+      "text": "In-50A,Ue-400V"
+     },
+     {
+      "amps": 50,
+      "strength": "bare_label",
+      "text": "50A"
+     }
+    ],
+    "meter_ratings": [],
+    "plates": [],
+    "ct_ratios": [],
+    "display_readings": [],
+    "excluded": [],
+    "breaker_words": true,
+    "meter_words": false,
+    "ct_words": false
+   },
+   "barcodes": [],
+   "photo_type": "breaker",
+   "photo_type_signs": [
+    "breaker text"
+   ],
+   "model_copy": "examples/33559518/model/task_2554731022_370103_20260305070950.jpg",
+   "crops": [
+    {
+     "kind": "breaker",
+     "text": "50A",
+     "path": "examples/33559518/crops/task_2554731022_370103_20260305070950_breaker_0.jpg"
+    },
+    {
+     "kind": "breaker",
+     "text": "In-50A,Ue-400V",
+     "path": "examples/33559518/crops/task_2554731022_370103_20260305070950_breaker_1.jpg"
+    },
+    {
+     "kind": "breaker",
+     "text": "50A",
+     "path": "examples/33559518/crops/task_2554731022_370103_20260305070950_breaker_2.jpg"
+    }
+   ],
+   "timings_s": {
+    "decode": 0.007,
+    "quality_hash": 0.01,
+    "ocr_full": 1.125,
+    "barcode": 0.12,
+    "write_copies": 0.004,
+    "total": 1.267
+   },
+   "ocr_engine": "rapidocr"
+  },
+  {
+   "file": "task_2554731022_370103_20260305070959.jpg",
+   "ok": true,
+   "exif": {},
+   "width": 768,
+   "height": 1024,
+   "bytes": 261432,
+   "quality": {
+    "blur": 899.4,
+    "brightness": 141.0,
+    "blurry": false,
+    "dark": false
+   },
+   "dhash": "4b4b6b7373232b23",
+   "phash": "af03d2e57d6a6a90",
+   "watermark": {
+    "task_id": "33559518",
+    "request_id": "44538773",
+    "meter_no": "AES2320896633640",
+    "date_raw": "03/05/202607:10",
+    "date_iso": "2026-03-05",
+    "time": "07:10",
+    "lat": 29.63974479,
+    "lng": 43.52391438,
+    "lines": [
+     "Task Id33559518-Request Id44538773",
+     "MeterNo:AES2320896633640",
+     "Date:03/05/202607:10",
+     "Location:29.6397447900,43.5239143800"
+    ],
+    "readable": true,
+    "box": [
+     403,
+     919,
+     661,
+     998
+    ]
+   },
+   "ocr_lines": [],
+   "candidates": {
+    "serials": [],
+    "partial_serial_digits": [],
+    "breaker_amps": [],
+    "meter_ratings": [],
+    "plates": [],
+    "ct_ratios": [],
+    "display_readings": [],
+    "excluded": [],
+    "breaker_words": false,
+    "meter_words": false,
+    "ct_words": false
+   },
+   "barcodes": [],
+   "photo_type": "unknown",
+   "photo_type_signs": [],
+   "model_copy": "examples/33559518/model/task_2554731022_370103_20260305070959.jpg",
+   "crops": [],
+   "timings_s": {
+    "decode": 0.005,
+    "quality_hash": 0.007,
+    "ocr_full": 0.436,
+    "barcode": 0.134,
+    "write_copies": 0.005,
+    "total": 0.588
+   },
+   "ocr_engine": "rapidocr"
+  }
+ ],
+ "checks": {
+  "watermark": {
+   "task_id": {
+    "value": "33559518",
+    "votes": 4,
+    "readable": 4,
+    "status": "CONFIRMED"
+   },
+   "request_id": {
+    "value": "44538773",
+    "votes": 4,
+    "readable": 4,
+    "status": "CONFIRMED"
+   },
+   "meter_no": {
+    "value": "AES2320896633640",
+    "votes": 4,
+    "readable": 4,
+    "status": "CONFIRMED"
+   },
+   "date": {
+    "value": "2026-03-05",
+    "votes": 4,
+    "readable": 4,
+    "status": "CONFIRMED"
+   },
+   "latlng": {
+    "value": "29.63974,43.52391",
+    "votes": 4,
+    "readable": 4,
+    "status": "CONFIRMED"
+   },
+   "photos_with_watermark": 4,
+   "photos": 4,
+   "distinct_sources": 4,
+   "first_time": "2026-03-05 07:09",
+   "last_time": "2026-03-05 07:10",
+   "gps_spread_m": 0.0
+  },
+  "task": {
+   "status": "PASS",
+   "matching_photos": 4,
+   "of": 4
+  },
+  "request": {
+   "status": "PASS",
+   "watermark": "44538773",
+   "ifs": "44538773"
+  },
+  "date": {
+   "status": "PASS",
+   "ifs_work_day": "2026-03-05",
+   "source": "date_time",
+   "photo_days": [
+    "2026-03-05"
+   ]
+  },
+  "location": {
+   "status": "NOT_APPLIED",
+   "reason": "IFS has no LAT/LNG"
+  },
+  "meter": {
+   "status": "APPROVED",
+   "rule_id": "R2",
+   "reason": "The meter label reads AES2320896633640, which matches IFS and the watermark.",
+   "physical_meter": "AES2320896633640",
+   "watermark_meter": "AES2320896633640",
+   "ifs_meter": "AES2320896633640",
+   "confirmed_by": [
+    "ocr_label"
+   ],
+   "confirmed_in_photos": [
+    "task_2554731022_370103_20260305070934.jpg"
+   ],
+   "serials_read": [
+    "AES2320896633640"
+   ],
+   "neighbour_serials": [],
+   "partial_ifs_tails": [
+    "0896633640"
+   ],
+   "meters_identified": 1,
+   "other_meter_unread": false,
+   "ifs_format": {
+    "serial": "AES2320896633640",
+    "valid": true,
+    "problems": [],
+    "year": 2023,
+    "device_code": "208",
+    "device_type": "Smart Direct Meter 100A",
+    "ct_expected": false,
+    "max_breaker_a": 100
+   },
+   "replacement": {
+    "claimed": true,
+    "new_meter_reference": "ECC2420841180758",
+    "reference_source": "survey",
+    "reference_conflict": "",
+    "new_meter_format_ok": true,
+    "old_meter_photos": [
+     "task_2554731022_370103_20260305070934.jpg"
+    ],
+    "new_meter_photos": [],
+    "old_meter_seen": true,
+    "new_meter_seen": false,
+    "status": "not_shown",
+    "shown": false,
+    "reason": "no photo shows the new meter ECC2420841180758"
+   },
+   "confidence": 0.98,
+   "pending_model": false
+  },
+  "meter_kind": "direct",
+  "subscription": {
+   "status": "NOT_FOUND",
+   "result": "",
+   "reason": "OCR found no printed plate; the model looks for handwritten or faint plates",
+   "plates": []
+  },
+  "breaker": {
+   "ifs": 50,
+   "survey_entered": "50",
+   "meter_max_a": 100,
+   "readings": [
+    {
+     "amps": 50,
+     "strength": "bare_label",
+     "photo": "task_2554731022_370103_20260305070950.jpg"
+    },
+    {
+     "amps": 50,
+     "strength": "rated_in",
+     "photo": "task_2554731022_370103_20260305070950.jpg"
+    },
+    {
+     "amps": 50,
+     "strength": "bare_label",
+     "photo": "task_2554731022_370103_20260305070950.jpg"
+    }
+   ],
+   "status": "CONFIRMED",
+   "result": "match",
+   "amps": 50,
+   "above_meter_max": false,
+   "distinct_sources": 1,
+   "linked_to_ifs_meter": false,
+   "verified_for_reject": false,
+   "reason": "the breaker shows 50A, IFS has 50A"
+  },
+  "reading": {
+   "status": "FAIL",
+   "entered": 223940,
+   "display": 23940,
+   "photos": [
+    "task_2554731022_370103_20260305070934.jpg",
+    "task_2554731022_370103_20260305070940.jpg"
+   ]
+  },
+  "duplicates": [],
+  "quality_issues": [],
+  "unreadable_files": [],
+  "survey_photos": {
+   "survey_photo_refs": [
+    {
+     "question": "meter_picture",
+     "time": "20260305072506",
+     "file": "survey_result_2554731022_370103_20260305072506.jpg"
+    },
+    {
+     "question": "torque_wrench_picture",
+     "time": "20260305072445",
+     "file": "survey_result_2554731022_370103_20260305072445.jpg"
+    },
+    {
+     "question": "box_picture",
+     "time": "20260305072454",
+     "file": "survey_result_2554731022_370103_20260305072454.jpg"
+    }
+   ],
+   "delivered_first": "20260305070934",
+   "delivered_last": "20260305070959",
+   "survey_photos_after_last_delivered": 3
+  },
+  "membership": {
+   "foreign_by_watermark": [],
+   "probable_ocr_misreads": [],
+   "name_id_reference": "2554731022_370103",
+   "name_id_reference_source": "survey references",
+   "name_id_differs": [],
+   "names_without_ids": []
+  }
+ },
+ "verifications": [],
+ "questions": [
+  {
+   "qid": "meter_number_match",
+   "question": "Is Meter Number matching?",
+   "severity": "red",
+   "answer": "Correct",
+   "answered": "yes",
+   "result": "pass",
+   "fail_class": "",
+   "evidence": "The meter label reads AES2320896633640, which matches IFS and the watermark.",
+   "image_filename": "task_2554731022_370103_20260305070934.jpg",
+   "source": "code",
+   "model_task": "",
+   "provisional": ""
+  },
+  {
+   "qid": "torque_wrench_picture",
+   "question": "Picture of torque wrench",
+   "severity": "yellow",
+   "answer": "survey_result_2554731022_370103_20260305072445.jpg",
+   "answered": "yes",
+   "result": "pass",
+   "fail_class": "",
+   "evidence": "The contractor submitted a torque wrench picture; it is not among the delivered photos, so the answer is accepted.",
+   "image_filename": "",
+   "source": "code",
+   "model_task": "",
+   "provisional": ""
+  },
+  {
+   "qid": "lug_screw",
+   "question": "Company lug screw (tightening force 35)",
+   "severity": "yellow",
+   "answer": "Done",
+   "answered": "yes",
+   "result": "pending",
+   "fail_class": "",
+   "evidence": "",
+   "image_filename": "",
+   "source": "model",
+   "model_task": "Do any photos show a loose, missing or sticking-out lug screw, or damaged copper at the lugs?",
+   "provisional": "pass"
+  },
+  {
+   "qid": "meter_picture",
+   "question": "Picture for meter",
+   "severity": "red",
+   "answer": "survey_result_2554731022_370103_20260305072506.jpg",
+   "answered": "yes",
+   "result": "pass",
+   "fail_class": "",
+   "evidence": "A photo shows the meter with a readable label and display.",
+   "image_filename": "task_2554731022_370103_20260305070934.jpg",
+   "source": "code",
+   "model_task": "",
+   "provisional": ""
+  },
+  {
+   "qid": "box_picture",
+   "question": "Picture of full box exterior",
+   "severity": "red",
+   "answer": "survey_result_2554731022_370103_20260305072454.jpg",
+   "answered": "yes",
+   "result": "pending",
+   "fail_class": "",
+   "evidence": "",
+   "image_filename": "",
+   "source": "model",
+   "model_task": "Does any photo show the whole meter box from outside (open or closed)?",
+   "provisional": ""
+  },
+  {
+   "qid": "ct_ratio_match",
+   "question": "Is CT Ratio matching?",
+   "severity": "red",
+   "answer": "Correct",
+   "answered": "yes",
+   "result": "pass",
+   "fail_class": "",
+   "evidence": "This is a direct meter with no CTs, so the answer is accepted.",
+   "image_filename": "",
+   "source": "code",
+   "model_task": "",
+   "provisional": ""
+  },
+  {
+   "qid": "site_cleaning",
+   "question": "Is Site Cleaning Done?",
+   "severity": "yellow",
+   "answer": "Not asked",
+   "answered": "no",
+   "result": "not_asked",
+   "fail_class": "",
+   "evidence": "The survey for METER REPLACEMENT tickets does not ask this question.",
+   "image_filename": "",
+   "source": "code",
+   "model_task": "",
+   "provisional": ""
+  },
+  {
+   "qid": "meter_reachable",
+   "question": "Meter can be reached",
+   "severity": "red",
+   "answer": "Yes - يمكن الوصول للعداد",
+   "answered": "yes",
+   "result": "pass",
+   "fail_class": "",
+   "evidence": "The meter is in place and its label was read, as the contractor said.",
+   "image_filename": "task_2554731022_370103_20260305070934.jpg",
+   "source": "code",
+   "model_task": "",
+   "provisional": ""
+  },
+  {
+   "qid": "subscription_match",
+   "question": "Is Subscription Number matching?",
+   "severity": "red",
+   "answer": "Correct",
+   "answered": "yes",
+   "result": "pending",
+   "fail_class": "",
+   "evidence": "",
+   "image_filename": "",
+   "source": "model",
+   "model_task": "Find the subscription number plate (digits split by slashes) on the box door, frame, wall or meter body, including handwritten or faint ones. Read every digit; say which compartment it belongs to. Do not report a meter serial, SEC contract number or date.",
+   "provisional": ""
+  },
+  {
+   "qid": "breaker_match",
+   "question": "Is Circuit Breaker matching?",
+   "severity": "red",
+   "answer": "Correct",
+   "answered": "yes",
+   "result": "pass",
+   "fail_class": "",
+   "evidence": "The breaker shows 50A, which matches IFS.",
+   "image_filename": "task_2554731022_370103_20260305070950.jpg",
+   "source": "code",
+   "model_task": "",
+   "provisional": ""
+  },
+  {
+   "qid": "supply_source",
+   "question": "Is Source of Supply correct?",
+   "severity": "yellow",
+   "answer": "Not asked",
+   "answered": "no",
+   "result": "not_asked",
+   "fail_class": "",
+   "evidence": "The survey for METER REPLACEMENT tickets does not ask this question.",
+   "image_filename": "",
+   "source": "code",
+   "model_task": "",
+   "provisional": ""
+  },
+  {
+   "qid": "box_material",
+   "question": "Box Material / Type",
+   "severity": "red",
+   "answer": "Fiber",
+   "answered": "yes",
+   "result": "pending",
+   "fail_class": "",
+   "evidence": "",
+   "image_filename": "",
+   "source": "model",
+   "model_task": "The contractor answered Fiber. From a photo of the whole box from outside, is it fiber (one moulded shell, rounded corners) or steel (flat sheets, screws/hinges at the edge, rust streaks, welded seams)? Name the sign you see, or say 'cannot be checked'.",
+   "provisional": ""
+  },
+  {
+   "qid": "meter_box_type",
+   "question": "Meter Box Type",
+   "severity": "red",
+   "answer": "Not asked",
+   "answered": "no",
+   "result": "not_asked",
+   "fail_class": "",
+   "evidence": "The survey for METER REPLACEMENT tickets does not ask this question.",
+   "image_filename": "",
+   "source": "code",
+   "model_task": "",
+   "provisional": ""
+  },
+  {
+   "qid": "box_status",
+   "question": "Box Status",
+   "severity": "red",
+   "answer": "Not asked",
+   "answered": "no",
+   "result": "not_asked",
+   "fail_class": "",
+   "evidence": "The survey for METER REPLACEMENT tickets does not ask this question.",
+   "image_filename": "",
+   "source": "code",
+   "model_task": "",
+   "provisional": ""
+  },
+  {
+   "qid": "breaker_condition",
+   "question": "Breaker Condition",
+   "severity": "red",
+   "answer": "Not asked",
+   "answered": "no",
+   "result": "not_asked",
+   "fail_class": "",
+   "evidence": "The survey for METER REPLACEMENT tickets does not ask this question.",
+   "image_filename": "",
+   "source": "code",
+   "model_task": "",
+   "provisional": ""
+  },
+  {
+   "qid": "meter_condition",
+   "question": "Meter Condition",
+   "severity": "red",
+   "answer": "Bad",
+   "answered": "yes",
+   "result": "pending",
+   "fail_class": "",
+   "evidence": "",
+   "image_filename": "",
+   "source": "model",
+   "model_task": "The contractor answered Bad for the meter. Do the photos show damage (burn or smoke marks, melting, cracks, rust eaten through, loose mounting, water damage, broken parts)? Dust and light weathering are not damage.",
+   "provisional": ""
+  },
+  {
+   "qid": "action_taken",
+   "question": "Action Taken",
+   "severity": "red",
+   "answer": "تم استبدال العداد ولا يحتاج إلى صيانة",
+   "answered": "yes",
+   "result": "fail",
+   "fail_class": "cannot_check",
+   "evidence": "The contractor reports a meter replacement, but no photo shows the new meter ECC2420841180758.",
+   "image_filename": "",
+   "source": "code",
+   "model_task": "",
+   "provisional": ""
+  },
+  {
+   "qid": "remarks",
+   "question": "Remarks exist",
+   "severity": "red",
+   "answer": "Not asked",
+   "answered": "no",
+   "result": "not_asked",
+   "fail_class": "",
+   "evidence": "The survey for METER REPLACEMENT tickets does not ask this question.",
+   "image_filename": "",
+   "source": "code",
+   "model_task": "",
+   "provisional": ""
+  },
+  {
+   "qid": "ct_condition",
+   "question": "Current Transformer (CT)",
+   "severity": "red",
+   "answer": "Not asked",
+   "answered": "no",
+   "result": "not_asked",
+   "fail_class": "",
+   "evidence": "The survey for METER REPLACEMENT tickets does not ask this question.",
+   "image_filename": "",
+   "source": "code",
+   "model_task": "",
+   "provisional": ""
+  },
+  {
+   "qid": "sticker_placed_meter",
+   "question": "Did you place warning sticker on meter?",
+   "severity": "yellow",
+   "answer": "No",
+   "answered": "yes",
+   "result": "pending",
+   "fail_class": "",
+   "evidence": "",
+   "image_filename": "",
+   "source": "model",
+   "model_task": "Contractor: No to placing a warning sticker on the meter. Compare the first and last photos of the meter: is there a new separate sticker label at the end?",
+   "provisional": ""
+  },
+  {
+   "qid": "sticker_exists_box",
+   "question": "Is there warning sticker on meter box?",
+   "severity": "yellow",
+   "answer": "No",
+   "answered": "yes",
+   "result": "pending",
+   "fail_class": "",
+   "evidence": "",
+   "image_filename": "",
+   "source": "model",
+   "model_task": "Contractor: No to a warning sticker already on the meter box. In the first photos, is there a separate sticker label (own edge/border) on the meter box? Printed faceplate text is not a sticker.",
+   "provisional": ""
+  },
+  {
+   "qid": "sticker_exists_meter",
+   "question": "Is there warning sticker on meter?",
+   "severity": "yellow",
+   "answer": "No",
+   "answered": "yes",
+   "result": "pending",
+   "fail_class": "",
+   "evidence": "",
+   "image_filename": "",
+   "source": "model",
+   "model_task": "Contractor: No to a warning sticker already on the meter. In the first photos, is there a separate sticker label (own edge/border) on the meter? Printed faceplate text is not a sticker.",
+   "provisional": ""
+  }
+ ],
+ "decision": {
+  "decision": "refer",
+  "decision_rule": "D12",
+  "decision_confidence": 0.75,
+  "rules_true": [
+   "D12"
+  ],
+  "rule_details": {
+   "D12": "cannot check"
+  },
+  "rule_final": false,
+  "decision_final": false,
+  "pending_questions": [
+   "lug_screw",
+   "box_picture",
+   "subscription_match",
+   "box_material",
+   "meter_condition",
+   "sticker_placed_meter",
+   "sticker_exists_box",
+   "sticker_exists_meter"
+  ],
+  "pending_verifications": [],
+  "possible_rules_from_pending": [
+   "MODEL_EVIDENCE_INVALID",
+   "D5",
+   "D5U",
+   "D8",
+   "D9",
+   "D10",
+   "D12",
+   "D16",
+   "D17",
+   "D18"
+  ],
+  "survey_definition": {
+   "key": "METER REPLACEMENT",
+   "approved": false
+  }
+ },
+ "for_model": [
+  {
+   "qid": "lug_screw",
+   "question": "Company lug screw (tightening force 35)",
+   "task": "Do any photos show a loose, missing or sticking-out lug screw, or damaged copper at the lugs?",
+   "provisional": "pass"
+  },
+  {
+   "qid": "box_picture",
+   "question": "Picture of full box exterior",
+   "task": "Does any photo show the whole meter box from outside (open or closed)?",
+   "provisional": ""
+  },
+  {
+   "qid": "subscription_match",
+   "question": "Is Subscription Number matching?",
+   "task": "Find the subscription number plate (digits split by slashes) on the box door, frame, wall or meter body, including handwritten or faint ones. Read every digit; say which compartment it belongs to. Do not report a meter serial, SEC contract number or date.",
+   "provisional": ""
+  },
+  {
+   "qid": "box_material",
+   "question": "Box Material / Type",
+   "task": "The contractor answered Fiber. From a photo of the whole box from outside, is it fiber (one moulded shell, rounded corners) or steel (flat sheets, screws/hinges at the edge, rust streaks, welded seams)? Name the sign you see, or say 'cannot be checked'.",
+   "provisional": ""
+  },
+  {
+   "qid": "meter_condition",
+   "question": "Meter Condition",
+   "task": "The contractor answered Bad for the meter. Do the photos show damage (burn or smoke marks, melting, cracks, rust eaten through, loose mounting, water damage, broken parts)? Dust and light weathering are not damage.",
+   "provisional": ""
+  },
+  {
+   "qid": "sticker_placed_meter",
+   "question": "Did you place warning sticker on meter?",
+   "task": "Contractor: No to placing a warning sticker on the meter. Compare the first and last photos of the meter: is there a new separate sticker label at the end?",
+   "provisional": ""
+  },
+  {
+   "qid": "sticker_exists_box",
+   "question": "Is there warning sticker on meter box?",
+   "task": "Contractor: No to a warning sticker already on the meter box. In the first photos, is there a separate sticker label (own edge/border) on the meter box? Printed faceplate text is not a sticker.",
+   "provisional": ""
+  },
+  {
+   "qid": "sticker_exists_meter",
+   "question": "Is there warning sticker on meter?",
+   "task": "Contractor: No to a warning sticker already on the meter. In the first photos, is there a separate sticker label (own edge/border) on the meter? Printed faceplate text is not a sticker.",
+   "provisional": ""
+  }
+ ],
+ "report": {
+  "schema_version": "secqc-result/1",
+  "task_id": "33559518",
+  "result_status": "provisional",
+  "decision_final": false,
+  "simulated": false,
+  "backend": {
+   "name": "",
+   "model": "",
+   "simulated": false,
+   "called": false
+  },
+  "decision": "refer",
+  "decision_rule": "D12",
+  "decision_confidence": 0.75,
+  "pending_checks": [
+   "lug_screw",
+   "box_picture",
+   "subscription_match",
+   "box_material",
+   "meter_condition",
+   "sticker_placed_meter",
+   "sticker_exists_box",
+   "sticker_exists_meter"
+  ],
+  "error": "",
+  "decision_summary": "Needs human review because the contractor reports a meter replacement, but no photo shows the new meter ECC2420841180758. The meter number (AES2320896633640) matches IFS, the subscription plate is still being checked and the breaker rating (50A) matches IFS. The box holds 1 meter as far as the labels show. Some checks still need the photo review.",
+  "input": {
+   "photo_source": "folder_scan",
+   "photos_listed": 4,
+   "photos_processed": 4,
+   "missing": [],
+   "extra_not_processed": [],
+   "unreadable": []
+  },
+  "survey_definition": {
+   "key": "METER REPLACEMENT",
+   "approved": false
+  },
+  "question_results": [
+   {
+    "question": "Is Meter Number matching?",
+    "severity": "red",
+    "answer": "Correct",
+    "result": "pass",
+    "evidence": "The meter label reads AES2320896633640, which matches IFS and the watermark.",
+    "image_filename": "task_2554731022_370103_20260305070934.jpg",
+    "answered": "yes",
+    "source": "code"
+   },
+   {
+    "question": "Picture of torque wrench",
+    "severity": "yellow",
+    "answer": "survey_result_2554731022_370103_20260305072445.jpg",
+    "result": "pass",
+    "evidence": "The contractor submitted a torque wrench picture; it is not among the delivered photos, so the answer is accepted.",
+    "image_filename": "",
+    "answered": "yes",
+    "source": "code"
+   },
+   {
+    "question": "Company lug screw (tightening force 35)",
+    "severity": "yellow",
+    "answer": "Done",
+    "result": "pending",
+    "evidence": "",
+    "image_filename": "",
+    "answered": "yes",
+    "source": "model"
+   },
+   {
+    "question": "Picture for meter",
+    "severity": "red",
+    "answer": "survey_result_2554731022_370103_20260305072506.jpg",
+    "result": "pass",
+    "evidence": "A photo shows the meter with a readable label and display.",
+    "image_filename": "task_2554731022_370103_20260305070934.jpg",
+    "answered": "yes",
+    "source": "code"
+   },
+   {
+    "question": "Picture of full box exterior",
+    "severity": "red",
+    "answer": "survey_result_2554731022_370103_20260305072454.jpg",
+    "result": "pending",
+    "evidence": "",
+    "image_filename": "",
+    "answered": "yes",
+    "source": "model"
+   },
+   {
+    "question": "Is CT Ratio matching?",
+    "severity": "red",
+    "answer": "Correct",
+    "result": "pass",
+    "evidence": "This is a direct meter with no CTs, so the answer is accepted.",
+    "image_filename": "",
+    "answered": "yes",
+    "source": "code"
+   },
+   {
+    "question": "Is Site Cleaning Done?",
+    "severity": "yellow",
+    "answer": "Not asked",
+    "result": "not_asked",
+    "evidence": "The survey for METER REPLACEMENT tickets does not ask this question.",
+    "image_filename": "",
+    "answered": "no",
+    "source": "code"
+   },
+   {
+    "question": "Meter can be reached",
+    "severity": "red",
+    "answer": "Yes - يمكن الوصول للعداد",
+    "result": "pass",
+    "evidence": "The meter is in place and its label was read, as the contractor said.",
+    "image_filename": "task_2554731022_370103_20260305070934.jpg",
+    "answered": "yes",
+    "source": "code"
+   },
+   {
+    "question": "Is Subscription Number matching?",
+    "severity": "red",
+    "answer": "Correct",
+    "result": "pending",
+    "evidence": "",
+    "image_filename": "",
+    "answered": "yes",
+    "source": "model"
+   },
+   {
+    "question": "Is Circuit Breaker matching?",
+    "severity": "red",
+    "answer": "Correct",
+    "result": "pass",
+    "evidence": "The breaker shows 50A, which matches IFS.",
+    "image_filename": "task_2554731022_370103_20260305070950.jpg",
+    "answered": "yes",
+    "source": "code"
+   },
+   {
+    "question": "Is Source of Supply correct?",
+    "severity": "yellow",
+    "answer": "Not asked",
+    "result": "not_asked",
+    "evidence": "The survey for METER REPLACEMENT tickets does not ask this question.",
+    "image_filename": "",
+    "answered": "no",
+    "source": "code"
+   },
+   {
+    "question": "Box Material / Type",
+    "severity": "red",
+    "answer": "Fiber",
+    "result": "pending",
+    "evidence": "",
+    "image_filename": "",
+    "answered": "yes",
+    "source": "model"
+   },
+   {
+    "question": "Meter Box Type",
+    "severity": "red",
+    "answer": "Not asked",
+    "result": "not_asked",
+    "evidence": "The survey for METER REPLACEMENT tickets does not ask this question.",
+    "image_filename": "",
+    "answered": "no",
+    "source": "code"
+   },
+   {
+    "question": "Box Status",
+    "severity": "red",
+    "answer": "Not asked",
+    "result": "not_asked",
+    "evidence": "The survey for METER REPLACEMENT tickets does not ask this question.",
+    "image_filename": "",
+    "answered": "no",
+    "source": "code"
+   },
+   {
+    "question": "Breaker Condition",
+    "severity": "red",
+    "answer": "Not asked",
+    "result": "not_asked",
+    "evidence": "The survey for METER REPLACEMENT tickets does not ask this question.",
+    "image_filename": "",
+    "answered": "no",
+    "source": "code"
+   },
+   {
+    "question": "Meter Condition",
+    "severity": "red",
+    "answer": "Bad",
+    "result": "pending",
+    "evidence": "",
+    "image_filename": "",
+    "answered": "yes",
+    "source": "model"
+   },
+   {
+    "question": "Action Taken",
+    "severity": "red",
+    "answer": "تم استبدال العداد ولا يحتاج إلى صيانة",
+    "result": "fail",
+    "evidence": "The contractor reports a meter replacement, but no photo shows the new meter ECC2420841180758.",
+    "image_filename": "",
+    "answered": "yes",
+    "source": "code"
+   },
+   {
+    "question": "Remarks exist",
+    "severity": "red",
+    "answer": "Not asked",
+    "result": "not_asked",
+    "evidence": "The survey for METER REPLACEMENT tickets does not ask this question.",
+    "image_filename": "",
+    "answered": "no",
+    "source": "code"
+   },
+   {
+    "question": "Current Transformer (CT)",
+    "severity": "red",
+    "answer": "Not asked",
+    "result": "not_asked",
+    "evidence": "The survey for METER REPLACEMENT tickets does not ask this question.",
+    "image_filename": "",
+    "answered": "no",
+    "source": "code"
+   },
+   {
+    "question": "Did you place warning sticker on meter?",
+    "severity": "yellow",
+    "answer": "No",
+    "result": "pending",
+    "evidence": "",
+    "image_filename": "",
+    "answered": "yes",
+    "source": "model"
+   },
+   {
+    "question": "Is there warning sticker on meter box?",
+    "severity": "yellow",
+    "answer": "No",
+    "result": "pending",
+    "evidence": "",
+    "image_filename": "",
+    "answered": "yes",
+    "source": "model"
+   },
+   {
+    "question": "Is there warning sticker on meter?",
+    "severity": "yellow",
+    "answer": "No",
+    "result": "pending",
+    "evidence": "",
+    "image_filename": "",
+    "answered": "yes",
+    "source": "model"
+   }
+  ],
+  "critical_observations": [
+   "Meter replacement reported: old AES2320896633640, new ECC2420841180758; not confirmed: no photo shows the new meter ECC2420841180758."
+  ],
+  "observation_not_reported_by_tech": [
+   {
+    "observation": "The contractor entered meter reading 223940, but the meter display shows 23940 kWh.",
+    "image": "task_2554731022_370103_20260305070934.jpg"
+   },
+   {
+    "observation": "The survey answers refer to 3 photos taken after the last delivered photo; those photos were not delivered.",
+    "image": ""
+   }
+  ],
+  "actions_for_contractor": [
+   "Provide a photo of the old meter before removal and a later photo of the new meter ECC2420841180758 installed in the same position, each with its label readable."
+  ],
+  "images_processed": 4,
+  "extracted_visual_data": {
+   "box_material": "",
+   "meters_in_box": 1,
+   "breaker_rating": "50A",
+   "subscription_plate": ""
+  }
+ },
+ "timings": {
+  "load_s": 0.0019,
+  "photos_s": 3.1816,
+  "photos": 4,
+  "checks_and_rules_s": 0.002
+ }
+}

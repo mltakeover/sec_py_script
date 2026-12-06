@@ -1,0 +1,12 @@
+Metadata-Version: 2.4
+Name: secqc
+Version: 0.3.0
+Summary: SEC meter maintenance ticket checks: deterministic photo/record tier + model judgment
+Requires-Python: >=3.10
+Requires-Dist: numpy
+Requires-Dist: pillow
+Requires-Dist: scipy
+Requires-Dist: zxing-cpp
+Requires-Dist: rapidocr_onnxruntime
+Requires-Dist: onnxruntime
+Requires-Dist: httpx

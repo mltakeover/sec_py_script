@@ -1,0 +1,558 @@
+{
+ "type": "object",
+ "additionalProperties": false,
+ "required": [
+  "equipment_present",
+  "evidence_views",
+  "components",
+  "connections",
+  "observations",
+  "questions",
+  "meter_labels",
+  "other_meter_unread",
+  "meter_displays",
+  "plates",
+  "breaker_amps",
+  "box_material",
+  "box_material_sign",
+  "phase_order_wrong",
+  "tightening",
+  "replacement_position",
+  "verifications",
+  "translations"
+ ],
+ "properties": {
+  "equipment_present": {
+   "type": "boolean"
+  },
+  "evidence_views": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+     "view",
+     "covered",
+     "images"
+    ],
+    "properties": {
+     "view": {
+      "type": "string",
+      "enum": [
+       "exterior_overall",
+       "interior_overall",
+       "meter_clear",
+       "breaker_clear",
+       "utility_terminals_closeup",
+       "customer_terminals_closeup",
+       "cable_routes",
+       "before_after_pairs"
+      ]
+     },
+     "covered": {
+      "type": "string",
+      "enum": [
+       "clear",
+       "partial",
+       "not_shown"
+      ]
+     },
+     "images": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     }
+    }
+   }
+  },
+  "components": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+     "component",
+     "coverage",
+     "side_basis",
+     "images",
+     "limits",
+     "na_reason"
+    ],
+    "properties": {
+     "component": {
+      "type": "string",
+      "enum": [
+       "meter_box",
+       "meter",
+       "circuit_breaker",
+       "utility_terminals",
+       "customer_terminals",
+       "utility_cables",
+       "customer_cables",
+       "earthing",
+       "seals",
+       "warning_labels",
+       "current_transformers"
+      ]
+     },
+     "coverage": {
+      "type": "string",
+      "enum": [
+       "clear",
+       "partial",
+       "not_shown",
+       "not_applicable"
+      ]
+     },
+     "side_basis": {
+      "type": "string",
+      "enum": [
+       "wiring_arrangement",
+       "cable_routing",
+       "marking",
+       "not_determined",
+       "not_relevant"
+      ]
+     },
+     "images": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     },
+     "limits": {
+      "type": "string"
+     },
+     "na_reason": {
+      "type": "string"
+     }
+    }
+   }
+  },
+  "connections": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+     "ref",
+     "kind",
+     "side",
+     "where",
+     "image",
+     "bbox_2d",
+     "state",
+     "cables_at_terminal"
+    ],
+    "properties": {
+     "ref": {
+      "type": "string"
+     },
+     "kind": {
+      "type": "string",
+      "enum": [
+       "terminal",
+       "cable_route"
+      ]
+     },
+     "side": {
+      "type": "string",
+      "enum": [
+       "utility",
+       "customer",
+       "side_not_determined"
+      ]
+     },
+     "where": {
+      "type": "string"
+     },
+     "image": {
+      "type": "string"
+     },
+     "bbox_2d": {
+      "type": "array",
+      "items": {
+       "type": "integer"
+      }
+     },
+     "state": {
+      "type": "string",
+      "enum": [
+       "no_visible_defect",
+       "defect_seen",
+       "not_clear"
+      ]
+     },
+     "cables_at_terminal": {
+      "type": "integer"
+     }
+    }
+   }
+  },
+  "observations": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+     "component",
+     "side",
+     "type",
+     "description",
+     "image",
+     "bbox_2d",
+     "confidence",
+     "visibility_limits",
+     "reported_by_contractor",
+     "after_status"
+    ],
+    "properties": {
+     "component": {
+      "type": "string",
+      "enum": [
+       "meter_box",
+       "meter",
+       "circuit_breaker",
+       "utility_terminals",
+       "customer_terminals",
+       "utility_cables",
+       "customer_cables",
+       "earthing",
+       "seals",
+       "warning_labels",
+       "current_transformers",
+       "site",
+       "other"
+      ]
+     },
+     "side": {
+      "type": "string",
+      "enum": [
+       "utility",
+       "customer",
+       "side_not_determined",
+       "not_relevant"
+      ]
+     },
+     "type": {
+      "type": "string",
+      "enum": [
+       "crack",
+       "fracture",
+       "deformation",
+       "burn_mark",
+       "charring",
+       "melting",
+       "arcing_mark",
+       "exposed_conductor",
+       "exposed_strands",
+       "cracked_insulation",
+       "cut_insulation",
+       "corrosion",
+       "rust_through",
+       "missing_or_open_cover",
+       "door_damage",
+       "broken_or_missing_seal",
+       "loose_or_missing_screw",
+       "loose_or_unsupported_cable",
+       "cable_entry_unsealed",
+       "water_damage",
+       "waste_left",
+       "wrong_phase_order",
+       "other"
+      ]
+     },
+     "description": {
+      "type": "string"
+     },
+     "image": {
+      "type": "string"
+     },
+     "bbox_2d": {
+      "type": "array",
+      "items": {
+       "type": "integer"
+      }
+     },
+     "confidence": {
+      "type": "string",
+      "enum": [
+       "high",
+       "medium",
+       "low"
+      ]
+     },
+     "visibility_limits": {
+      "type": "string"
+     },
+     "reported_by_contractor": {
+      "type": "string",
+      "enum": [
+       "yes",
+       "no",
+       "unclear"
+      ]
+     },
+     "after_status": {
+      "type": "string",
+      "enum": [
+       "corrected",
+       "still_present",
+       "not_shown_after",
+       "no_after_photos",
+       "not_applicable"
+      ]
+     }
+    }
+   }
+  },
+  "questions": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+     "qid",
+     "result",
+     "fail_kind",
+     "evidence",
+     "image",
+     "bbox_2d"
+    ],
+    "properties": {
+     "qid": {
+      "type": "string"
+     },
+     "result": {
+      "type": "string",
+      "enum": [
+       "consistent",
+       "inconsistent",
+       "insufficient_evidence",
+       "not_applicable"
+      ]
+     },
+     "fail_kind": {
+      "type": "string",
+      "enum": [
+       "",
+       "contradicted",
+       "safety",
+       "other"
+      ]
+     },
+     "evidence": {
+      "type": "string"
+     },
+     "image": {
+      "type": "string"
+     },
+     "bbox_2d": {
+      "type": "array",
+      "items": {
+       "type": "integer"
+      }
+     }
+    }
+   }
+  },
+  "meter_labels": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+     "serial",
+     "image",
+     "readable"
+    ],
+    "properties": {
+     "serial": {
+      "type": "string"
+     },
+     "image": {
+      "type": "string"
+     },
+     "readable": {
+      "type": "boolean"
+     }
+    }
+   }
+  },
+  "other_meter_unread": {
+   "type": "boolean"
+  },
+  "meter_displays": {
+   "type": "integer"
+  },
+  "plates": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+     "plate",
+     "image",
+     "kind",
+     "certain",
+     "ifs_meter_compartment"
+    ],
+    "properties": {
+     "plate": {
+      "type": "string"
+     },
+     "image": {
+      "type": "string"
+     },
+     "kind": {
+      "type": "string",
+      "enum": [
+       "printed",
+       "handwritten"
+      ]
+     },
+     "certain": {
+      "type": "boolean"
+     },
+     "ifs_meter_compartment": {
+      "type": "boolean"
+     }
+    }
+   }
+  },
+  "breaker_amps": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+     "amps",
+     "image",
+     "ifs_meter_breaker"
+    ],
+    "properties": {
+     "amps": {
+      "type": "integer"
+     },
+     "image": {
+      "type": "string"
+     },
+     "ifs_meter_breaker": {
+      "type": "boolean"
+     }
+    }
+   }
+  },
+  "box_material": {
+   "type": "string",
+   "enum": [
+    "fiber",
+    "steel",
+    "cannot be checked"
+   ]
+  },
+  "box_material_sign": {
+   "type": "string"
+  },
+  "phase_order_wrong": {
+   "type": "boolean"
+  },
+  "tightening": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "torque_wrench_visible",
+    "reading_visible",
+    "linked_to_terminal",
+    "image"
+   ],
+   "properties": {
+    "torque_wrench_visible": {
+     "type": "boolean"
+    },
+    "reading_visible": {
+     "type": "boolean"
+    },
+    "linked_to_terminal": {
+     "type": "boolean"
+    },
+    "image": {
+     "type": "string"
+    }
+   }
+  },
+  "replacement_position": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "old_image",
+    "new_image",
+    "same_position",
+    "evidence"
+   ],
+   "properties": {
+    "old_image": {
+     "type": "string"
+    },
+    "new_image": {
+     "type": "string"
+    },
+    "same_position": {
+     "type": "string",
+     "enum": [
+      "yes",
+      "no",
+      "unclear",
+      ""
+     ]
+    },
+    "evidence": {
+     "type": "string"
+    }
+   }
+  },
+  "verifications": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+     "vid",
+     "value",
+     "image"
+    ],
+    "properties": {
+     "vid": {
+      "type": "string"
+     },
+     "value": {
+      "type": "string"
+     },
+     "image": {
+      "type": "string"
+     }
+    }
+   }
+  },
+  "translations": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+     "qid",
+     "english"
+    ],
+    "properties": {
+     "qid": {
+      "type": "string"
+     },
+     "english": {
+      "type": "string"
+     }
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,100 @@
+{
+ "_comment": "Which survey questions each task type must answer. TASK_TYPE values are mapped EXPLICITLY in 'task_types'; an unmapped task type gets 'unknown_task_type' (every question required, not approved) and never inherits a category's approval. A required question that is missing counts as unanswered; a question not listed is 'not asked'. Only approved definitions allow an 'approve'. Edit this file, not the code.",
+ "definitions": {
+  "METER MAINTENANCE": {
+   "approved": true,
+   "source": "Stage 2 validator prompt, master list 9A",
+   "question_list": "MM",
+   "required": [
+    "meter_number_match",
+    "torque_wrench_picture",
+    "lug_screw",
+    "meter_picture",
+    "box_picture",
+    "ct_ratio_match",
+    "site_cleaning",
+    "meter_reachable",
+    "subscription_match",
+    "breaker_match",
+    "supply_source",
+    "box_material",
+    "meter_box_type",
+    "box_status",
+    "breaker_condition",
+    "meter_condition",
+    "action_taken",
+    "remarks",
+    "ct_condition",
+    "sticker_placed_meter",
+    "sticker_exists_box",
+    "sticker_exists_meter"
+   ],
+   "required_extras": []
+  },
+  "IMPROVE AND EXTRACT": {
+   "approved": true,
+   "source": "Stage 2 validator prompt, master list 9B",
+   "question_list": "IE",
+   "required": [
+    "meter_number_match",
+    "meter_picture",
+    "cable_picture",
+    "box_picture",
+    "lug_screw",
+    "ct_ratio_match",
+    "site_cleaning",
+    "meter_reachable",
+    "subscription_match",
+    "breaker_match",
+    "supply_source",
+    "box_material",
+    "meter_box_type",
+    "box_status",
+    "breaker_condition",
+    "meter_condition",
+    "action_taken",
+    "remarks",
+    "sticker_placed_box",
+    "sticker_placed_meter",
+    "sticker_exists_box",
+    "sticker_exists_meter"
+   ],
+   "required_extras": []
+  },
+  "METER REPLACEMENT": {
+   "approved": false,
+   "source": "Derived from sample ticket 33559518 - NOT confirmed by SEC",
+   "question_list": "MM",
+   "required": [
+    "meter_number_match",
+    "torque_wrench_picture",
+    "lug_screw",
+    "meter_picture",
+    "box_picture",
+    "ct_ratio_match",
+    "meter_reachable",
+    "subscription_match",
+    "breaker_match",
+    "box_material",
+    "meter_condition",
+    "action_taken",
+    "sticker_placed_meter",
+    "sticker_exists_box",
+    "sticker_exists_meter"
+   ],
+   "required_extras": [
+    "new_meter_number"
+   ]
+  }
+ },
+ "unknown_task_type": {
+  "approved": false,
+  "source": "No definition: every master-list question is required",
+  "required": "all"
+ },
+ "task_types": {
+  "METER MAINTENANCE": "METER MAINTENANCE",
+  "METER REPLACEMENT": "METER REPLACEMENT",
+  "IMPROVE AND EXTRACT": "IMPROVE AND EXTRACT"
+ }
+}
